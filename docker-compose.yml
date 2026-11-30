@@ -1,0 +1,39 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: secretary
+      POSTGRES_PASSWORD: secretary
+      POSTGRES_DB: secretary
+    ports:
+      - "15432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - secretary
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U secretary -d secretary"]
+      interval: 2s
+      timeout: 5s
+      retries: 10
+
+  app:
+    build: .
+    ports:
+      - "18080:18080"
+      - "18081:18081"
+    environment:
+      DATABASE_URL: postgresql://secretary:secretary@postgres:5432/secretary
+      PARENT_HASH: ${PARENT_HASH}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - secretary
+
+networks:
+  secretary:
+    driver: bridge
+
+volumes:
+  postgres_data:
