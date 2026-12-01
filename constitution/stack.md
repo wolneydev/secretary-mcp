@@ -1,7 +1,7 @@
 # Stack
 
 ## Front end
-O painel HTML roda na porta 18081.
+O painel HTML roda na porta 80.
 O painel fica no mesmo processo Python do servidor.
 
 ## Back end
@@ -22,7 +22,8 @@ Um contêiner Docker roda na máquina local.
 
 ## Reason for each choice
 O painel HTML existe, porque o administrador gera os hashes no navegador.
-O painel usa a porta 18081, porque o MCP permanece na porta 18080.
+O painel usa a porta 80, porque o HTTP padrão fica no navegador.
+O MCP usa a porta 8000, porque essa é a porta padrão do uvicorn.
 O servidor usa Python, porque o SDK MCP oficial existe para Python.
 O banco é PostgreSQL, porque as tarefas e a agenda ficam em um só lugar.
 Os testes usam pytest e pytest-asyncio, porque as chamadas MCP são assíncronas.

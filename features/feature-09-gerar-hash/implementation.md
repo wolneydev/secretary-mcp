@@ -1,7 +1,7 @@
 # Implementation: Gerar um hash com nome único
 
 ## Approach
-O painel HTML na porta 18081 exige o hash pai.
+O painel HTML na porta 80 exige o hash pai.
 O painel lê Authorization com o prefixo Bearer.
 O valor tem de ser igual a PARENT_HASH.
 A geração valida o nome, grava o SHA-256 e mostra o segredo uma vez.
@@ -10,7 +10,7 @@ A resposta de erro é HTML 400.
 Nome inválido ou repetido devolve erro e não grava linha.
 
 ## Steps
-1. Exponha o painel HTML na porta 18081.
+1. Exponha o painel HTML na porta 80.
 2. Recuse a geração sem o hash pai.
 3. Recuse um nome vazio.
 4. Recuse um nome com mais de 80 caracteres.

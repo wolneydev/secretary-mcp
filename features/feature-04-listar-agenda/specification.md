@@ -35,6 +35,6 @@ O aplicativo móvel fica fora do escopo.
 - O fim do item é posterior ao início da janela.
 - A lista vem em ordem de início, da mais cedo para a mais tarde.
 - A lista traz no máximo 100 itens.
-- A ferramenta entra no servidor MCP da porta 18080.
+- A ferramenta entra no servidor MCP da porta 8000.
 - Os testes desfazem a transação no fim.
 - O teste de tempo abre a conexão antes de medir a chamada.

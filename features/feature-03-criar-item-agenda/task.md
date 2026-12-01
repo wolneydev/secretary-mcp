@@ -9,7 +9,7 @@
 | # | Task | Source file | Status |
 |---|---|---|---|
 | 1 | Crie o pacote secretary_mcp se ele não existe. | implementation.md | Done |
-| 2 | Exponha o servidor MCP na porta 18080 se ele não escuta. | implementation.md | Done |
+| 2 | Exponha o servidor MCP na porta 8000 se ele não escuta. | implementation.md | Done |
 | 3 | Crie o Dockerfile e o docker-compose.yml se eles não existem. | implementation.md | Done |
 | 4 | Crie a tabela item_agenda no PostgreSQL. | implementation.md | Done |
 | 5 | Registre a ferramenta criar_item_agenda. | implementation.md | Done |

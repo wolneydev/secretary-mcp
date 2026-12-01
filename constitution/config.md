@@ -7,6 +7,7 @@
   O Dockerfile instala as dependências com pip.
   O Dockerfile não roda testes.
 - Run command: python -m secretary_mcp
+- Exposed ports: 80 (painel) e 8000 (MCP)
 
 ## docker-compose.yml
 - Services:
@@ -16,10 +17,10 @@
   O projeto não constrói a imagem do PostgreSQL.
   O comando docker compose up -d inicia os serviços.
 - Ports:
-  O servidor Python usa a porta 18080 para o MCP.
-  O painel usa a porta 18081.
-  Na máquina, o PostgreSQL usa a porta 15432.
-  Dentro da rede, o PostgreSQL escuta a porta 5432.
+  O servidor Python usa a porta 8000 para o MCP.
+  O painel usa a porta 80.
+  Na máquina e no contêiner, o PostgreSQL usa a porta 5432.
+  A imagem Python expõe 80 e 8000.
 - Env file:
   O arquivo .env guarda PARENT_HASH.
   O arquivo .env não entra no git.

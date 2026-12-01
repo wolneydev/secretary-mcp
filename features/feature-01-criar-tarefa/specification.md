@@ -35,6 +35,6 @@ O aplicativo móvel fica fora do escopo.
 - A coluna id é um inteiro gerado pelo PostgreSQL.
 - O servidor usa asyncpg.
 - O pacote Python do SDK se chama mcp.
-- O servidor MCP escuta em 0.0.0.0 na porta 18080.
+- O servidor MCP escuta em 0.0.0.0 na porta 8000.
 - Os testes leem a linha na mesma transação e depois desfazem a transação.
 - O teste de tempo abre a conexão antes de medir a chamada.

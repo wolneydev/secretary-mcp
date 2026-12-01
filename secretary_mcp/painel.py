@@ -14,7 +14,7 @@ from starlette.routing import Route
 from secretary_mcp.auth import exigir_parent_hash, sha256_hex
 from secretary_mcp.db import open_pool
 
-PORTA = 18081
+PORTA = 80
 NOME_MAX = 80
 LISTA_MAX = 100
 COOKIE_ADMIN = "painel_admin"

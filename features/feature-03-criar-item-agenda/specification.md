@@ -35,7 +35,7 @@ O aplicativo móvel fica fora do escopo.
 - O título tem de 1 a 200 caracteres.
 - O PostgreSQL guarda a agenda de uma pessoa.
 - O pacote secretary_mcp é criado se ele não existe.
-- O servidor MCP escuta em 0.0.0.0 na porta 18080.
+- O servidor MCP escuta em 0.0.0.0 na porta 8000.
 - O servidor usa asyncpg.
 - O pacote Python do SDK se chama mcp.
 - Os testes leem a linha na mesma transação e depois desfazem a transação.

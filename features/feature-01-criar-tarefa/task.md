@@ -9,7 +9,7 @@
 | # | Task | Source file | Status |
 |---|---|---|---|
 | 1 | Crie o pacote secretary_mcp. | implementation.md | Done |
-| 2 | Exponha o servidor MCP na porta 18080. | implementation.md | Done |
+| 2 | Exponha o servidor MCP na porta 8000. | implementation.md | Done |
 | 3 | Crie a tabela tarefa no PostgreSQL. | implementation.md | Done |
 | 4 | Abra o pool asyncpg com DATABASE_URL. | implementation.md | Done |
 | 5 | Registre a ferramenta criar_tarefa. | implementation.md | Done |

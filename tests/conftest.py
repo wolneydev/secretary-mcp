@@ -5,7 +5,7 @@ import pytest_asyncio
 
 from secretary_mcp.db import ensure_schema
 
-DEFAULT_URL = "postgresql://secretary:secretary@127.0.0.1:15432/secretary"
+DEFAULT_URL = "postgresql://secretary:secretary@127.0.0.1:5432/secretary"
 
 
 @pytest_asyncio.fixture

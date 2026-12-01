@@ -7,7 +7,7 @@ A ferramenta valida o título antes do insert.
 
 ## Steps
 1. Crie o pacote secretary_mcp.
-2. Exponha o servidor MCP na porta 18080.
+2. Exponha o servidor MCP na porta 8000.
 3. Crie a tabela tarefa no PostgreSQL.
 4. Abra o pool asyncpg com DATABASE_URL.
 5. Registre a ferramenta criar_tarefa.

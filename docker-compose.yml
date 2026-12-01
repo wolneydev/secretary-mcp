@@ -6,7 +6,7 @@ services:
       POSTGRES_PASSWORD: secretary
       POSTGRES_DB: secretary
     ports:
-      - "15432:5432"
+      - "5432:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     networks:
@@ -20,8 +20,8 @@ services:
   app:
     build: .
     ports:
-      - "18080:18080"
-      - "18081:18081"
+      - "8000:8000"
+      - "80:80"
     environment:
       DATABASE_URL: postgresql://secretary:secretary@postgres:5432/secretary
       PARENT_HASH: ${PARENT_HASH}

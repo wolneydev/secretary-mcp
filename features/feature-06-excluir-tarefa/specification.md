@@ -31,6 +31,6 @@ O aplicativo móvel fica fora do escopo.
 - A exclusão é um DELETE no PostgreSQL.
 - A tabela se chama tarefa.
 - O PostgreSQL apaga o vínculo em tarefa_agenda quando a tarefa some.
-- A ferramenta entra no servidor MCP da porta 18080.
+- A ferramenta entra no servidor MCP da porta 8000.
 - Os testes leem a tabela na mesma transação e depois desfazem a transação.
 - O teste de tempo abre a conexão antes de medir a chamada.

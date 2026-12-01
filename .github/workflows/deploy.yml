@@ -1,0 +1,49 @@
+# Secrets: HOST, USERNAME, SSH_KEY, DEPLOY_PATH
+# App: MCP 8000, painel 80, Postgres 5432. SSH: 22.
+name: Deploy Hostinger
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install and test
+        run: |
+          pip install -e ".[dev]"
+          pytest
+
+  deploy:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copy files to VPS
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.HOST }}
+          username: ${{ secrets.USERNAME }}
+          key: ${{ secrets.SSH_KEY }}
+          port: 22
+          source: "."
+          target: ${{ secrets.DEPLOY_PATH }}
+          overwrite: true
+          rm: false
+          exclude: ".git,.env,.venv,__pycache__,.pytest_cache"
+      - name: Start containers
+        uses: appleboy/ssh-action@v1.2.2
+        with:
+          host: ${{ secrets.HOST }}
+          username: ${{ secrets.USERNAME }}
+          key: ${{ secrets.SSH_KEY }}
+          port: 22
+          script: |
+            cd "${{ secrets.DEPLOY_PATH }}"
+            bash deploy/remote-up.sh

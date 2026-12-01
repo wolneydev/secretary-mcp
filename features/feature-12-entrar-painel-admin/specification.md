@@ -34,7 +34,7 @@ As rotas /hashes e /gerar continuam aceitando Authorization Bearer.
 O aplicativo móvel fica fora do escopo.
 
 ## Assumptions
-- A URL isolada é /admin na porta 18081.
+- A URL isolada é /admin na porta 80.
 - O campo do formulário se chama hash.
 - O campo usa type password.
 - A mensagem de campo vazio ou hash errado é "O hash pai está ausente."

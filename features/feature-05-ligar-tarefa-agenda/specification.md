@@ -32,6 +32,6 @@ O aplicativo móvel fica fora do escopo.
 - Uma tarefa fica ligada a um item da agenda.
 - Uma chamada nova substitui o item anterior da mesma tarefa.
 - Um item da agenda pode receber várias tarefas.
-- A ferramenta entra no servidor MCP da porta 18080.
+- A ferramenta entra no servidor MCP da porta 8000.
 - Os testes desfazem a transação no fim.
 - O teste de tempo abre a conexão antes de medir a chamada.
