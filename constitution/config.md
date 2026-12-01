@@ -17,16 +17,18 @@
   O projeto não constrói a imagem do PostgreSQL.
   O comando docker compose up -d inicia os serviços.
 - Ports:
-  O servidor Python usa a porta 8000 para o MCP.
-  O painel usa a porta 80.
+  O Caddy escuta 80 e 443 na VPS.
+  O MCP escuta 8000 só na rede Docker.
+  O painel escuta 80 só na rede Docker.
   Na máquina e no contêiner, o PostgreSQL usa a porta 5432.
   A imagem Python expõe 80 e 8000.
 - Env file:
-  O arquivo .env guarda PARENT_HASH.
+  O arquivo .env guarda PARENT_HASH e DOMAIN.
   O arquivo .env não entra no git.
-  O arquivo .env.example traz o nome PARENT_HASH sem segredo real.
+  O arquivo .env.example traz PARENT_HASH e DOMAIN sem segredo real.
 - Volumes:
   Um volume nomeado guarda os dados do PostgreSQL.
+  Um volume nomeado guarda os certificados do Caddy.
   O servidor Python não usa volume.
 - Networks:
   Os dois serviços usam uma rede bridge com o nome secretary.
@@ -36,6 +38,7 @@
 |---|---|---|
 | DATABASE_URL | Liga o servidor Python ao PostgreSQL. | postgresql://secretary:secretary@postgres:5432/secretary |
 | PARENT_HASH | Autoriza o administrador no MCP e no painel. | troque-este-valor |
+| DOMAIN | Nome DNS para o Caddy pedir o certificado. | mcp.seudominio.com |
 | POSTGRES_USER | Cria o usuário. | secretary |
 | POSTGRES_PASSWORD | Cria a senha. | secretary |
 | POSTGRES_DB | Cria o banco. | secretary |

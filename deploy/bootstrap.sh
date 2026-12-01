@@ -12,7 +12,7 @@ mkdir -p "$TARGET"
 if command -v ufw >/dev/null 2>&1; then
   ufw allow 22/tcp
   ufw allow 80/tcp
-  ufw allow 8000/tcp
+  ufw allow 443/tcp
 fi
 
 if [[ ! -f "$TARGET/.env" ]]; then
