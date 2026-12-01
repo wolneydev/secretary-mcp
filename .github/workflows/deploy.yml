@@ -10,9 +10,26 @@ on:
 jobs:
   test:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: secretary
+          POSTGRES_PASSWORD: secretary
+          POSTGRES_DB: secretary
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U secretary -d secretary"
+          --health-interval 2s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://secretary:secretary@127.0.0.1:5432/secretary
+      PARENT_HASH: ci-parent-hash
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Install and test
@@ -24,7 +41,7 @@ jobs:
     needs: test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Copy files to VPS
         uses: appleboy/scp-action@v0.1.7
         with:
