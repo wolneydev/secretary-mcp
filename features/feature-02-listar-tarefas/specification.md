@@ -32,6 +32,6 @@ O aplicativo móvel fica fora do escopo.
 - A lista vem da tarefa mais nova para a mais antiga.
 - A lista traz no máximo 100 tarefas.
 - A ordem usa a coluna criada_em.
-- A ferramenta entra no servidor MCP da porta 18080.
+- A ferramenta entra no servidor MCP da porta 8000.
 - Os testes desfazem a transação no fim.
 - O teste de tempo abre a conexão antes de medir a chamada.

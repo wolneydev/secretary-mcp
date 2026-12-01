@@ -26,7 +26,7 @@ A ferramenta MCP não muda nesta feature.
 O aplicativo móvel fica fora do escopo.
 
 ## Assumptions
-- O painel escuta na porta 18081.
+- O painel escuta na porta 80.
 - O painel só aceita o valor de PARENT_HASH.
 - O painel lê Authorization com o prefixo Bearer.
 - A resposta de sucesso é HTML 200.

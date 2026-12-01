@@ -8,7 +8,7 @@
 ## Tasks
 | # | Task | Source file | Status |
 |---|---|---|---|
-| 1 | Exponha o painel HTML na porta 18081. | implementation.md | Done |
+| 1 | Exponha o painel HTML na porta 80. | implementation.md | Done |
 | 2 | Recuse a geração sem o hash pai. | implementation.md | Done |
 | 3 | Recuse um nome vazio. | implementation.md | Done |
 | 4 | Recuse um nome com mais de 80 caracteres. | implementation.md | Done |

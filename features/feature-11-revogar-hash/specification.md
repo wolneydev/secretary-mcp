@@ -27,7 +27,7 @@ O painel não apaga a linha de chave_acesso.
 O aplicativo móvel fica fora do escopo.
 
 ## Assumptions
-- O painel escuta na porta 18081.
+- O painel escuta na porta 80.
 - O painel só aceita o valor de PARENT_HASH.
 - O painel lê Authorization com o prefixo Bearer.
 - A rota de revogação é POST /revogar.

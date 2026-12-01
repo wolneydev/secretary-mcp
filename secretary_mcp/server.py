@@ -77,7 +77,7 @@ async def _servir() -> None:
         uvicorn.Config(
             mcp.streamable_http_app(host="0.0.0.0"),
             host="0.0.0.0",
-            port=18080,
+            port=8000,
             log_level="info",
         )
     )

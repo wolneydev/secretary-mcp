@@ -7,7 +7,7 @@ A ferramenta valida o título, o início e o fim antes do insert.
 
 ## Steps
 1. Crie o pacote secretary_mcp se ele não existe.
-2. Exponha o servidor MCP na porta 18080 se ele não escuta.
+2. Exponha o servidor MCP na porta 8000 se ele não escuta.
 3. Crie o Dockerfile e o docker-compose.yml se eles não existem.
 4. Crie a tabela item_agenda no PostgreSQL.
 5. Registre a ferramenta criar_item_agenda.

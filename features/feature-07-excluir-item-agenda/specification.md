@@ -33,6 +33,6 @@ O aplicativo móvel fica fora do escopo.
 - A tabela se chama item_agenda.
 - O PostgreSQL apaga o vínculo em tarefa_agenda quando o item some.
 - A tarefa ligada permanece na tabela tarefa.
-- A ferramenta entra no servidor MCP da porta 18080.
+- A ferramenta entra no servidor MCP da porta 8000.
 - Os testes leem a tabela na mesma transação e depois desfazem a transação.
 - O teste de tempo abre a conexão antes de medir a chamada.

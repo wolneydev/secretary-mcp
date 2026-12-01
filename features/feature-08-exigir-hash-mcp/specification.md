@@ -40,6 +40,6 @@ O aplicativo móvel fica fora do escopo.
 - O hash revogado tem revogado igual a verdadeiro.
 - A checagem ocorre na execução da ferramenta.
 - O initialize do MCP não exige hash.
-- O servidor MCP escuta na porta 18080.
+- O servidor MCP escuta na porta 8000.
 - Os testes desfazem a transação no fim.
 - O teste de tempo abre a conexão antes de medir a chamada.
